@@ -28,7 +28,7 @@ Pastellhaaren. Sie begrüßt dich morgens, freut sich mit dir, wenn du etwas
 abhakst, und schaut auf jeder Seite ein bisschen vorbei. Mit dabei sind ihre
 Freunde, ein runder Begleiter im Hoodie und ein kleiner Marshmallow.
 
-Lilo Planner ist eine Planer-App der Firma **Lilo Planer**. Sie fühlt sich an
+Lilo Planner ist eine Planer-App der Firma **Planer Lilo**. Sie fühlt sich an
 wie ein Papierplaner mit Washi-Tape, Linienpapier und Stickern, ist aber immer
 dabei und vergisst nichts.
 
