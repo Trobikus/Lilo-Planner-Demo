@@ -342,12 +342,10 @@ Bildschirmränder passen sich deinem Handy an.
 
 Lilo Planner wächst Schritt für Schritt. Das hier ist als Nächstes geplant:
 
-| | Was kommt | Wann |
-| --- | --- | --- |
-| 🎨 | **Der echte Lilo-Look:** fertige Illustrationen, Lilo mit vielen Gefühlen, eigene Motive und Sticker für Cozy, Cute und Happy | kommt bald |
-| 🩷 | **Washi-Tape und Sticker** frei auf deinen Planerseiten platzieren | kommt bald |
-| ❄️ | **Saison-Deko**, zum Beispiel ein Winterpaket für die Adventszeit | kommt bald |
-| 📱 | **Im App Store und bei Google Play**, zuerst als geschlossene Testphase | kommt bald |
+- 🎨 **Der echte Lilo-Look:** fertige Illustrationen, Lilo mit vielen Gefühlen, eigene Motive und Sticker für Cozy, Cute und Happy (kommt bald)
+- 🩷 **Washi-Tape und Sticker** frei auf deinen Planerseiten platzieren (kommt bald)
+- ❄️ **Saison-Deko**, zum Beispiel ein Winterpaket für die Adventszeit (kommt bald)
+- 📱 **Im App Store und bei Google Play**, zuerst als geschlossene Testphase (kommt bald)
 
 > 💡 Lilo Planner ist eine reine Planer-App: Es gibt keinen Shop und keine
 > Käufe in der App. Alle Sticker und Deko sind einfach mit dabei.
@@ -357,4 +355,15 @@ Lilo Planner wächst Schritt für Schritt. Das hier ist als Nächstes geplant:
 <div align="center">
 <br>
 Mit 🩷 gemacht für Lilo Planer
+</div>
+
+<div align="center">
+
+---
+
+**© Lilo Planer. Alle Rechte vorbehalten.**<br>
+Alle Inhalte dieses Repositorys, besonders Bilder, Figuren, Screenshots und
+Texte, sind urheberrechtlich geschützt. Jede Nutzung, Kopie, Veränderung,
+Weitergabe und Vermarktung ist untersagt. Details stehen in der Datei [LICENSE](./LICENSE).
+
 </div>
