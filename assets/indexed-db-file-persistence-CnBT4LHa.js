@@ -1,2 +1,0 @@
-import{n as e,r as t,t as n}from"./index-vglLKKdG.js";var r=`planner.sqlite`,i=class{description=`IndexedDB`;async load(){let e=await t(),i=await n(e,`files`,r);if(i===void 0)return null;if(i instanceof Uint8Array)return i;throw Error(`Stored database file is corrupted (unexpected type)`)}async save(n){let i=await t();await e(i,`files`,r,n)}};export{i as IndexedDbFilePersistence};
-//# sourceMappingURL=indexed-db-file-persistence-CnBT4LHa.js.map
