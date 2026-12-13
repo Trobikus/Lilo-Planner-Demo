@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-D-PdmiOa.js","assets/index-D-aN_Ive.js","assets/index-Dgsn2hjr.css"])))=>i.map(i=>d[i]);
+import{w as e,x as t}from"./index-D-aN_Ive.js";var n=e(`App`,{web:()=>t(()=>import(`./web-D-PdmiOa.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1,2]))});export{n as App};
